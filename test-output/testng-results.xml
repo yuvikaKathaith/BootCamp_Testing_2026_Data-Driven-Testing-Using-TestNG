@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-05T21:41:11 IST" name="Default suite" finished-at="2026-02-05T21:41:47 IST" duration-ms="36006">
+    <groups>
+    </groups>
+    <test started-at="2026-02-05T21:41:11 IST" name="Default test" finished-at="2026-02-05T21:41:47 IST" duration-ms="36006">
+      <class name="dataProvider.SwagLabsDemo">
+        <test-method signature="Browser(java.lang.String,java.lang.String)[pri:0, instance:dataProvider.SwagLabsDemo@40005471]" started-at="2026-02-05T21:41:11 IST" name="Browser" data-provider="SwagLabs" finished-at="2026-02-05T21:41:21 IST" duration-ms="10230" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[standard_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Browser -->
+        <test-method signature="Browser(java.lang.String,java.lang.String)[pri:0, instance:dataProvider.SwagLabsDemo@40005471]" started-at="2026-02-05T21:41:21 IST" name="Browser" data-provider="SwagLabs" finished-at="2026-02-05T21:41:33 IST" duration-ms="12296" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[locked_out_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Browser -->
+        <test-method signature="Browser(java.lang.String,java.lang.String)[pri:0, instance:dataProvider.SwagLabsDemo@40005471]" started-at="2026-02-05T21:41:33 IST" name="Browser" data-provider="SwagLabs" finished-at="2026-02-05T21:41:43 IST" duration-ms="10072" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[problem_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Browser -->
+        <test-method is-config="true" signature="exit()[pri:0, instance:dataProvider.SwagLabsDemo@40005471]" started-at="2026-02-05T21:41:43 IST" name="exit" finished-at="2026-02-05T21:41:47 IST" duration-ms="3328" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- exit -->
+      </class> <!-- dataProvider.SwagLabsDemo -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
